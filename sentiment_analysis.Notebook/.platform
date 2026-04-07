@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "sentiment_analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "fcfc6a3c-4e26-af44-432e-feb79b13eb98"
+  }
+}

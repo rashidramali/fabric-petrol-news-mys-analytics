@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "GetSerpApi"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c7482b48-60c6-b59a-46a3-cee818193782"
+  }
+}

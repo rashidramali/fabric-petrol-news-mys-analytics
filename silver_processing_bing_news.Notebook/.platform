@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "silver_processing_bing_news"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "09a228ef-d4e0-b192-463d-d79fe191cb41"
+  }
+}
